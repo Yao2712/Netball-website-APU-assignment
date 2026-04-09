@@ -1,0 +1,175 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta content="text/html; charset=utf-8" http-equiv="Content-Type">    <title>Feedback - APU Netball Club</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="top-bar">
+        <a href="index.html">
+            <img src="apu logo.jpg" alt="APU Netball Club Logo" title="Go to Home">
+        </a>
+        <ul class="navbar">
+            <li><a href="index.html">Home</a></li>
+        <li>
+            <a href="#" id="aboutBtn">About ▼</a>
+            <div class="dropdown" id="aboutDropdown">
+                <a href="about.html">About Us</a>
+                <a href="mission-vision-objective.html">Mission , Vision &amp; Objective</a>
+                <a href="rules-regulations.html">Rules &amp; Regulations</a>
+                <a href="attire.html">Required Attire</a>
+            </div>
+        </li>
+            <li><a href="events-calendar.html">Events</a></li>
+            <li><a href="news.html">News &amp; Media</a></li>
+            <li><a href="registration.html">Join Us</a></li>
+            <li><a href="enquiry.html">Enquiry</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </div>
+
+    <div class="content">
+        <h1 class="page-title">Feedback &amp; Suggestions</h1>
+        
+        <div style="background-color: #e8f5e9; padding: 20px; border-radius: 8px; margin-bottom: 30px;">
+            <h3>💬 Your Voice Matters!</h3>
+            <p>We value your feedback to improve our club. Share your thoughts, suggestions, or concerns about:</p>
+            <ul>
+                <li>Training sessions and coaches</li>
+                <li>Club events and activities</li>
+                <li>Facilities and equipment</li>
+                <li>Communication and updates</li>
+                <li>Any other suggestions</li>
+            </ul>
+        </div>
+        
+        <form id="feedbackForm">
+            <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" placeholder="Your full name" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="your.email@student.apu.edu.my" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="member">Are you a club member?</label>
+                <select id="member" name="member">
+                    <option value="">Select...</option>
+                    <option value="yes">Yes, current member</option>
+                    <option value="former">Former member</option>
+                    <option value="no">No, but interested</option>
+                    <option value="parent">Parent/Guardian</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="category">Feedback Category *</label>
+                <select id="category" name="category" required>
+                    <option value="">Select category...</option>
+                    <option value="training">Training Sessions</option>
+                    <option value="events">Club Events</option>
+                    <option value="facilities">Facilities &amp; Equipment</option>
+                    <option value="communication">Communication</option>
+                    <option value="committee">Club Committee</option>
+                    <option value="suggestion">General Suggestion</option>
+                    <option value="complaint">Complaint</option>
+                    <option value="praise">Praise/Appreciation</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="rating">Overall Rating</label>
+                <div style="display: flex; gap: 10px; margin: 10px 0;">
+                    <label style="display: flex; align-items: center;">
+                        <input type="radio" name="rating" value="1"> 1 (Poor)
+                    </label>
+                    <label style="display: flex; align-items: center;">
+                        <input type="radio" name="rating" value="2"> 2
+                    </label>
+                    <label style="display: flex; align-items: center;">
+                        <input type="radio" name="rating" value="3"> 3 (Average)
+                    </label>
+                    <label style="display: flex; align-items: center;">
+                        <input type="radio" name="rating" value="4"> 4
+                    </label>
+                    <label style="display: flex; align-items: center;">
+                        <input type="radio" name="rating" value="5"> 5 (Excellent)
+                    </label>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label for="message">Your Feedback *</label>
+                <textarea id="message" name="message" placeholder="Please provide detailed feedback..." rows="6" required></textarea>
+            </div>
+            
+            <div class="form-group">
+                <label for="improvement">Suggestions for Improvement</label>
+                <textarea id="improvement" name="improvement" placeholder="How can we improve?" rows="4"></textarea>
+            </div>
+            
+            <div class="form-group">
+                <label>
+                    <input type="checkbox" name="anonymous" value="yes">
+                    Submit anonymously (your name will not be shared)
+                </label>
+            </div>
+            
+            <div class="form-group">
+                <label>
+                    <input type="checkbox" name="contact" value="yes">
+                    You may contact me for follow-up
+                </label>
+            </div>
+            
+            <div style="margin-top: 30px;">
+                <input type="submit" value="Submit Feedback">
+                <input type="reset" value="Clear Form" style="background-color: #757575;">
+            </div>
+        </form>
+        
+        <div style="margin-top: 40px; padding-top: 20px; border-top: 1px solid #ddd;">
+            <h3>📊 Recent Feedback Updates</h3>
+            <div style="background-color: #f8f9fa; padding: 15px; border-radius: 6px; margin: 15px 0;">
+                <p><strong>✅ Implemented (Jan 2026):</strong> Extended training hours based on member feedback</p>
+            </div>
+            <div style="background-color: #f8f9fa; padding: 15px; border-radius: 6px; margin: 15px 0;">
+                <p><strong>🔄 In Progress:</strong> Improving court lighting (expected completion: Mar 2026)</p>
+            </div>
+            <div style="background-color: #f8f9fa; padding: 15px; border-radius: 6px; margin: 15px 0;">
+                <p><strong>📋 Under Review:</strong> Suggestions for weekend training sessions</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© <span id="currentYear">2025</span> APU Netball Club</p>
+        <p>Asia Pacific University of Technology &amp; Innovation (APU)</p>
+    </footer>
+    
+        <script>
+	document.getElementById("feedbackForm").addEventListener("submit", function(event) {
+    	event.preventDefault();
+ 
+    	var name = document.getElementById("name").value;
+    	var email = document.getElementById("email").value;
+    	var message = document.getElementById("message").value;
+ 
+    	if (name === "" || email === "" || message === "") {
+        	alert("Please fill in all required fields.");
+        	return;
+   	 	}
+ 
+    	alert("Thank you for your feedback, " + name + "!");
+    	document.getElementById("feedbackForm").reset();
+	});
+</script>
+
+</body>
+</html>

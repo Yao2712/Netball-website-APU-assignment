@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+	<meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+	<title>Enquiry Form</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="top-bar">
+    <a href="index.html">
+        <img src="apu logo.jpg" alt="APU Netball Club Logo" title="Go to Home">
+    </a>
+    <ul class="navbar">
+        <li><a href="index.html">Home</a></li>
+        <li>
+            <a href="#" id="aboutBtn">About ▼</a>
+            <div class="dropdown" id="aboutDropdown">
+                <a href="about.html">About Us</a>
+                <a href="mission-vision-objective.html">Mission , Vision &amp; Objective</a>
+                <a href="rules-regulations.html">Rules &amp; Regulations</a>
+                <a href="attire.html">Required Attire</a>
+            </div>
+        </li>
+            <li><a href="events-calendar.html">Events</a></li>
+            <li><a href="news.html">News &amp; Media</a></li>
+            <li><a href="registration.html">Join Us</a></li>
+            <li><a href="enquiry.html">Enquiry</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </div>
+<div class="content">
+    <h2>General Enquiry</h2>
+    <p>Have a question? Send us a message.</p>
+
+    <form action="#" method="post">
+        <label>Name</label>
+        <input type="text" name="firstname" placeholder="Your name.." required>
+
+        <label>Email</label>
+        <input type="email" name="email" placeholder="Your email.." required>
+
+        <label>Subject</label>
+        <select name="subject">
+            <option value="general">General Question</option>
+            <option value="events">Event Details</option>
+            <option value="complaint">Feedback/Complaint</option>
+        </select>
+
+        <label>Message</label>
+        <textarea name="subject" placeholder="Write something.." style="height:200px"></textarea>
+
+        <input type="submit" value="Send Enquiry">
+    </form>
+</div>
+
+    <footer>
+        <p>© <span id="currentYear">2025</span> APU Netball Club</p>
+        <p>Asia Pacific University of Technology &amp; Innovation (APU)</p>
+    </footer>
+
+</body>
+</html>

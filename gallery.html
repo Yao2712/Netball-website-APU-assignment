@@ -1,0 +1,152 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>	
+	<meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+    <title>Gallery - APU Netball Club</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="top-bar">
+        <a href="index.html">
+            <img src="apu logo.jpg" alt="APU Netball Club Logo" title="Go to Home">
+        </a>
+        <ul class="navbar">
+            <li><a href="index.html">Home</a></li>
+        <li>
+            <a href="#" id="aboutBtn">About ▼</a>
+            <div class="dropdown" id="aboutDropdown">
+                <a href="about.html">About Us</a>
+                <a href="mission-vision-objective.html">Mission , Vision &amp; Objective</a>
+                <a href="rules-regulations.html">Rules &amp; Regulations</a>
+                <a href="attire.html">Required Attire</a>
+            </div>
+        </li>
+            <li><a href="events-calendar.html">Events</a></li>
+            <li><a href="news.html">News &amp; Media</a></li>
+            <li><a href="registration.html">Join Us</a></li>
+            <li><a href="enquiry.html">Enquiry</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </div>
+
+    <div class="content">
+        <h1 class="page-title">Photo Gallery</h1>
+        
+        <div style="text-align: center; margin-bottom: 30px;">
+            <div style="display: inline-block; margin: 0 10px;">
+                <button onclick="filterGallery('all')" style="background-color: #6a1b9a;">All Photos</button>
+            </div>
+            <div style="display: inline-block; margin: 0 10px;">
+                <button onclick="filterGallery('events')" style="background-color: #2e7d32;">Events</button>
+            </div>
+            <div style="display: inline-block; margin: 0 10px;">
+                <button onclick="filterGallery('training')" style="background-color: #ff9800;">Training</button>
+            </div>
+            <div style="display: inline-block; margin: 0 10px;">
+                <button onclick="filterGallery('team')" style="background-color: #2196f3;">Team</button>
+            </div>
+        </div>
+        
+        <div class="gallery" id="photoGallery">
+            <!-- Event Photos -->
+            <div class="gallery-item" data-category="events">
+                <img src="aboutus.jpg" alt="Tournament Winners 2025" style="height: 180px;">
+                <p style="text-align: center; margin: 5px 0; font-weight: bold;">🏆 Champions 2025</p>
+            </div>
+            
+            <div class="gallery-item" data-category="events">
+                <div style="width: 100%; height: 180px; background-color: #6a1b9a; display: flex; align-items: center; justify-content: center; color: white; border-radius: 4px;">
+                    <div style="text-align: center;">
+                        <div style="font-size: 40px;">🎉</div>
+                        <p style="margin: 0;">Annual Carnival 2024</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Training Photos -->
+            <div class="gallery-item" data-category="training">
+                <div style="width: 100%; height: 180px; background-color: #2e7d32; display: flex; align-items: center; justify-content: center; color: white; border-radius: 4px;">
+                    <div style="text-align: center;">
+                        <div style="font-size: 40px;">🏀</div>
+                        <p style="margin: 0;">Skills Training</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="training">
+                <div style="width: 100%; height: 180px; background-color: #ff9800; display: flex; align-items: center; justify-content: center; color: white; border-radius: 4px;">
+                    <div style="text-align: center;">
+                        <div style="font-size: 40px;">💪</div>
+                        <p style="margin: 0;">Fitness Session</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Team Photos -->
+            <div class="gallery-item" data-category="team">
+                <div style="width: 100%; height: 180px; background-color: #2196f3; display: flex; align-items: center; justify-content: center; color: white; border-radius: 4px;">
+                    <div style="text-align: center;">
+                        <div style="font-size: 40px;">👥</div>
+                        <p style="margin: 0;">Team 2025/2026</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="team">
+                <div style="width: 100%; height: 180px; background-color: #9c27b0; display: flex; align-items: center; justify-content: center; color: white; border-radius: 4px;">
+                    <div style="text-align: center;">
+                        <div style="font-size: 40px;">🤝</div>
+                        <p style="margin: 0;">Team Bonding</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- More Photos -->
+            <div class="gallery-item" data-category="events">
+                <div style="width: 100%; height: 180px; background-color: #4caf50; display: flex; align-items: center; justify-content: center; color: white; border-radius: 4px;">
+                    <div style="text-align: center;">
+                        <div style="font-size: 40px;">🎯</div>
+                        <p style="margin: 0;">Competition Day</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="training">
+                <div style="width: 100%; height: 180px; background-color: #ff5722; display: flex; align-items: center; justify-content: center; color: white; border-radius: 4px;">
+                    <div style="text-align: center;">
+                        <div style="font-size: 40px;">🏆</div>
+                        <p style="margin: 0;">Awards Ceremony</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div style="margin-top: 40px; background-color: #f8f9fa; padding: 20px; border-radius: 8px;">
+            <h3>Share Your Photos!</h3>
+            <p>Have photos from our events? Share them with us!</p>
+            <p>Email your photos to: <strong>photos.apunetball@student.apu.edu.my</strong></p>
+            <p>Follow us on Instagram: <strong>@apunetballclub</strong></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>© <span id="currentYear">2025</span> APU Netball Club</p>
+        <p>Asia Pacific University of Technology &amp; Innovation (APU)</p>
+    </footer>
+    
+    <script>
+    function filterGallery(category) {
+        const items = document.querySelectorAll('.gallery-item');
+        items.forEach(item => {
+            if (category === 'all' || item.dataset.category === category) {
+                item.style.display = 'block';
+            } else {
+                item.style.display = 'none';
+            }
+        });
+    }
+    </script>
+</body>
+</html>
